@@ -21,7 +21,7 @@
 
 1.Created an account in Heroku so that we can create a web application and deploy in the Heroku cloud.
 
-2. We deployed our increment of the project into Heroku in which we got three web services, weather api, translate api and clarifai api.
+2.We deployed our increment of the project into Heroku in which we got three web services, weather api, translate api and clarifai api.
 
 3.Opened the command terminal in the project location to run a set of commands and deploying the application into Heroku cloud.
 
