@@ -40,7 +40,7 @@
 
 ![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/cmd-3.JPG)
 
-![]()
+![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/cmd-4.JPG)
 
 ![]()
 
