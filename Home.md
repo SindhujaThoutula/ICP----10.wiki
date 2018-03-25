@@ -34,7 +34,7 @@
 
 **Below are the Screenshots of the Heroku app deployment.**
 
-![]()
+![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/cmd-1.JPG)
 
 ![]()
 
