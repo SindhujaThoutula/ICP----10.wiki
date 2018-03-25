@@ -36,7 +36,7 @@
 
 ![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/cmd-1.JPG)
 
-![]()
+![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/cmd-2.JPG)
 
 ![]()
 
