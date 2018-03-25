@@ -1,23 +1,23 @@
-ICP 10 SUBMISSION
+### ICP 10 SUBMISSION
 
-NAME : SINDHUJA THOUTULA
+**NAME : SINDHUJA THOUTULA**
 
-Class ID : "43"
+**Class ID : "43"**
 
-TECHNICAL PARTNER : RATNAVALLI AVASARALA 
+**TECHNICAL PARTNER : RATNAVALLI AVASARALA** 
 
-Class ID : "2"
+**Class ID : "2"**
 
-Github url : https://github.com/ratnavalli24/icp_10
+**Github url :** https://github.com/ratnavalli24/icp_10
 
 
-Task: Make changes to Heroku app:
+**Task: Make changes to Heroku app:**
 
-1.Change the web service needed for your project and deploy it to cloud
+**1.Change the web service needed for your project and deploy it to cloud**
 
-Source code link: https://github.com/ratnavalli24/icp_10/tree/master/source
+**Source code link:** https://github.com/ratnavalli24/icp_10/tree/master/source
 
-Steps for creating the application and deploying in the Heroku cloud.
+**Steps for creating the application and deploying in the Heroku cloud.**
 
 1.Created an account in Heroku so that we can create a web application and deploy in the Heroku cloud.
 
@@ -33,7 +33,7 @@ Steps for creating the application and deploying in the Heroku cloud.
 
 7.After pushing the code we can open the through Heroku local web or we can open the application using Open App on the Heroku app that is created.
 
-Below are the Screenshots of the Heroku app deployment.
+**Below are the Screenshots of the Heroku app deployment.**
 
 ![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/cmd-1.JPG)
 
