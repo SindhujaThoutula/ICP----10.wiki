@@ -10,7 +10,6 @@
 
 **Github url :** https://github.com/ratnavalli24/icp_10
 
-
 **Task: Make changes to Heroku app:**
 
 **1.Change the web service needed for your project and deploy it to cloud**
@@ -35,18 +34,31 @@
 
 **Below are the Screenshots of the Heroku app deployment.**
 
-![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/cmd-1.JPG)
+![]()
 
-![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/cmd-2.JPG)
+![]()
 
-![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/cmd-3.JPG?raw=true)
+![]()
 
-![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/cmd-4.JPG)
+![]()
 
-![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/output%20icp-10.JPG)
+![]()
 
-![](https://github.com/ratnavalli24/icp_10/blob/master/Documentation/output%20icp-101.JPG)
+![]()
 
+**Source Code:**
+
+
+
+**References:**
+
+www.youtube.com
+
+www.stackoverflow.com
+
+www.heroku.com
+
+Source Code
 
 
 
