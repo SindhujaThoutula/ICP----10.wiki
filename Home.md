@@ -44,7 +44,7 @@
 
 ![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/output%20icp-10.JPG)
 
-![]()
+![](https://github.com/SindhujaThoutula/ICP----10/blob/master/Documentation/output%20icp-101.JPG)
 
 **Source Code:**
 
